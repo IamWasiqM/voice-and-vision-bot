@@ -1,0 +1,18 @@
+[project]
+name = "myproject"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "elevenlabs>=2.37.0",
+    "ffmpeg>=1.4",
+    "gradio>=6.8.0",
+    "groq>=1.0.0",
+    "gtts>=2.5.4",
+    "pyaudio>=0.2.14",
+    "pydub>=0.25.1",
+    "python-dotenv>=1.2.1",
+    "speechrecognition>=3.14.5",
+    "streamlit>=1.54.0",
+]
